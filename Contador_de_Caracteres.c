@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main(void) {
+    char s[] = "Ola, mundo!"; 
+    int i;
+    for (i = 0; s[i] != '\0'; i++);
+
+    printf("A string e: \"%s\"\n", s);
+
+    printf("O comprimento e: %d\n", i);
+
+    return 0;
+}
